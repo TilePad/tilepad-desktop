@@ -3,7 +3,7 @@
 </script>
 
 <script lang="ts">
-  import type { TileId, TileModel } from "$lib/api/types/tiles";
+  import type { TileId, TileModel } from "#lib/api/types/tiles.ts";
 
   import EmptyTile from "./EmptyTile.svelte";
   import FilledTile from "./FilledTile.svelte";
@@ -116,7 +116,7 @@
     style="transform: translateX({left}px); width: {width}px; height: {height}px;"
   >
     {#each items as item (item.id)}
-      {@const tile = item.tile}
+      {const tile = $derived(item.tile)}
       {#if tile !== undefined}
         <FilledTile
           {tile}

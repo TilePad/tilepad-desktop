@@ -1,14 +1,14 @@
 <script lang="ts">
-  import type { PluginId, PluginTaskState } from "$lib/api/types/plugin";
-  import type { PluginRegistryEntry } from "$lib/api/types/plugins_registry";
+  import type { PluginId, PluginTaskState } from "#lib/api/types/plugin.ts";
+  import type { PluginRegistryEntry } from "#lib/api/types/plugins_registry.ts";
 
   import { toast } from "svelte-sonner";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { toastErrorMessage } from "$lib/api/utils/error";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
   import SolarRefreshLinear from "~icons/solar/refresh-linear";
-  import { createUpdatePlugin } from "$lib/api/plugins_registry";
-  import { reloadPlugin } from "$lib/api/plugins/plugins.requests";
-  import { createUninstallPlugin } from "$lib/api/plugins/plugins.mutations";
+  import { createUpdatePlugin } from "#lib/api/plugins_registry/index.ts";
+  import { reloadPlugin } from "#lib/api/plugins/plugins.requests.ts";
+  import { createUninstallPlugin } from "#lib/api/plugins/plugins.mutations.ts";
 
   import Button from "../input/Button.svelte";
   import PluginIcon from "./PluginIcon.svelte";

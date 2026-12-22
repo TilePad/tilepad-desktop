@@ -1,10 +1,10 @@
 <script lang="ts">
-  import type { TileModel } from "$lib/api/types/tiles";
+  import type { TileModel } from "#lib/api/types/tiles.ts";
 
   import { toast } from "svelte-sonner";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { toastErrorMessage } from "$lib/api/utils/error";
-  import { createDeleteTileMutation } from "$lib/api/tiles";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
+  import { createDeleteTileMutation } from "#lib/api/tiles/index.ts";
   import SolarTrashBinTrashBoldDuotone from "~icons/solar/trash-bin-trash-bold-duotone";
 
   import type { DialogProps } from "../dialog/Dialog.svelte";

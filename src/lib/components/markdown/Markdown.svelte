@@ -1,7 +1,7 @@
 <script lang="ts">
   import { marked } from "marked";
   import DOMPurify from "isomorphic-dompurify";
-  import "$lib/styles/github-markdown.css";
+  import "#lib/styles/github-markdown.css";
 
   type Props = {
     source: string;

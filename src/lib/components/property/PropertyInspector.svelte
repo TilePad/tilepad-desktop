@@ -1,25 +1,25 @@
 <script lang="ts">
-  import { Mutex } from "$lib/utils/mutex";
+  import { Mutex } from "#lib/utils/mutex.ts";
   import {
     UpdateKind,
     type TileIcon,
     type TileLabel,
-  } from "$lib/api/types/tiles";
+  } from "#lib/api/types/tiles.ts";
   import {
     type InspectorContext,
     isInspectorContextEqual,
-  } from "$lib/api/types/plugin";
+  } from "#lib/api/types/plugin.ts";
   import {
     sendPluginMessage,
     getPluginProperties,
     setPluginProperties,
-  } from "$lib/api/plugins";
+  } from "#lib/api/plugins/index.ts";
   import {
     getTile,
     createUpdateTileIconMutation,
     createUpdateTileLabelMutation,
     createUpdateTilePropertiesMutation,
-  } from "$lib/api/tiles";
+  } from "#lib/api/tiles/index.ts";
 
   import type { PropertyInspectorMessage } from "./propertyInspectorMessage";
 

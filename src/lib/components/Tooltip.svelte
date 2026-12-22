@@ -3,10 +3,11 @@
   import { type Snippet } from "svelte";
   import { fade } from "svelte/transition";
 
-  type Props = Tooltip.RootProps & {
+  type Props = Omit<Tooltip.RootProps, "children"> & {
     trigger: Snippet<[{ props: Record<string, unknown> }]>;
     triggerProps?: Tooltip.TriggerProps;
     title?: string;
+    children?: Snippet;
   };
 
   let {

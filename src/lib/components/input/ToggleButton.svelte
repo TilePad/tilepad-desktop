@@ -12,9 +12,8 @@
 
 <button
   type="button"
-  class:btn--active={active}
   {...props}
-  class="btn {props.class}"
+  class={["btn", props.class, { "btn--active": active }]}
 >
   {@render children?.()}
 </button>

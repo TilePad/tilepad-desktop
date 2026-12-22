@@ -1,28 +1,28 @@
 <script lang="ts">
-  import type { IconPack } from "$lib/api/types/icons";
+  import type { IconPack } from "#lib/api/types/icons.ts";
 
   import { resolve } from "$app/paths";
   import { toast } from "svelte-sonner";
-  import Aside from "$lib/components/Aside.svelte";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import Aside from "#lib/components/Aside.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import { compare as semverCompare } from "semver-ts";
-  import { createIconPacksQuery } from "$lib/api/icons";
-  import { getErrorMessage } from "$lib/api/utils/error";
+  import { createIconPacksQuery } from "#lib/api/icons/index.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
   import { createMutation } from "@tanstack/svelte-query";
-  import Button from "$lib/components/input/Button.svelte";
+  import Button from "#lib/components/input/Button.svelte";
   import SolarBoxBoldDuotone from "~icons/solar/box-bold-duotone";
   import SolarShopBoldDuotone from "~icons/solar/shop-bold-duotone";
-  import { getLatestIconPackVersions } from "$lib/api/icons_registry";
-  import IconPackCard from "$lib/components/icons/IconPackCard.svelte";
-  import SkeletonList from "$lib/components/skeleton/SkeletonList.svelte";
-  import ManualImportIconPack from "$lib/components/icons/ManualImportIconPack.svelte";
+  import { getLatestIconPackVersions } from "#lib/api/icons_registry/index.ts";
+  import IconPackCard from "#lib/components/icons/IconPackCard.svelte";
+  import SkeletonList from "#lib/components/skeleton/SkeletonList.svelte";
+  import ManualImportIconPack from "#lib/components/icons/ManualImportIconPack.svelte";
 
   const i18n = i18nContext.get();
 
   const iconPacksQuery = createIconPacksQuery();
 
   const checkUpdatesMutation = createMutation(() => ({
-    mutationFn: async ({ packs: packs }: { packs: IconPack[] }) => {
+    mutationFn: async ({ packs }: { packs: IconPack[] }) => {
       const latestVersions = await getLatestIconPackVersions(packs);
       const updates = [];
 
@@ -54,12 +54,11 @@
 <div class="layout">
   <div class="header">
     <div class="nav">
-      <a class="tab tab--active" href={resolve("/icons")}>
-        <SolarBoxBoldDuotone />
+      <a class="tab tab--active" href={resolve("icons")}
+        ><SolarBoxBoldDuotone /> {i18n.f("installed")}</a
+      >
 
-        {i18n.f("installed")}
-      </a>
-      <a class="tab" href={resolve("/icons/community")}>
+      <a class="tab" href={resolve("icons/community")}>
         <SolarShopBoldDuotone />
         {i18n.f("community_icon_packs")}
       </a>

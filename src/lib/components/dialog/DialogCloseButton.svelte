@@ -12,7 +12,7 @@
   import { Dialog, type DialogCloseProps } from "bits-ui";
   import Button, {
     type ButtonProps,
-  } from "$lib/components/input/Button.svelte";
+  } from "#lib/components/input/Button.svelte";
 
   const { button, buttonLabel, ...buttonProps }: DialogCloseButtonProps =
     $props();

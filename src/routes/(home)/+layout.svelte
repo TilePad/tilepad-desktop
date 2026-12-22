@@ -1,6 +1,6 @@
 <script lang="ts">
-  import FolderProvider from "$lib/components/folders/FolderProvider.svelte";
-  import ProfilesProvider from "$lib/components/profiles/ProfilesProvider.svelte";
+  import FolderProvider from "#lib/components/folders/FolderProvider.svelte";
+  import ProfilesProvider from "#lib/components/profiles/ProfilesProvider.svelte";
 
   import type { LayoutProps } from "./$types";
 

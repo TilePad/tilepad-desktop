@@ -1,11 +1,11 @@
 <script lang="ts">
-  import type { UpdateState } from "$lib/components/update/UpdaterPrompt.svelte";
+  import type { UpdateState } from "#lib/components/update/UpdaterPrompt.svelte";
 
   import { toast } from "svelte-sonner";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { toastErrorMessage } from "$lib/api/utils/error";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
   import { check, Update } from "@tauri-apps/plugin-updater";
-  import UpdaterPrompt from "$lib/components/update/UpdaterPrompt.svelte";
+  import UpdaterPrompt from "#lib/components/update/UpdaterPrompt.svelte";
 
   const i18n = i18nContext.get();
 
@@ -67,7 +67,7 @@
 </script>
 
 {#if currentState}
-  {@const update = currentState.update}
+  {const update = $derived(currentState.update)}
   <UpdaterPrompt
     update={currentState.update}
     state={currentState.state}

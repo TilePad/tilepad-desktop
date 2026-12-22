@@ -1,8 +1,8 @@
 <script module lang="ts">
   import type { ComponentProps } from "svelte";
 
-  import { range } from "$lib/api/utils/svelte.svelte";
-  import { PluginTaskState } from "$lib/api/types/plugin";
+  import { range } from "#lib/api/utils/svelte.svelte.ts";
+  import { PluginTaskState } from "#lib/api/types/plugin.ts";
   import { defineMeta } from "@storybook/addon-svelte-csf";
 
   import PluginCard from "./PluginCard.svelte";

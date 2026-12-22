@@ -9,8 +9,8 @@
 </script>
 
 <script lang="ts">
-  import type { PluginId } from "$lib/api/types/plugin";
-  import type { ActionId } from "$lib/api/types/actions";
+  import type { PluginId } from "#lib/api/types/plugin.ts";
+  import type { ActionId } from "#lib/api/types/actions.ts";
 
   import { getDraggingContext } from "../tiles/TileDraggingProvider.svelte";
 

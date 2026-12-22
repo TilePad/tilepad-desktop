@@ -1,9 +1,9 @@
 <script lang="ts">
   import { toast } from "svelte-sonner";
-  import { uploadUserIcon } from "$lib/api/icons";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { toastErrorMessage } from "$lib/api/utils/error";
-  import { TileIconType, type TileIcon } from "$lib/api/types/tiles";
+  import { uploadUserIcon } from "#lib/api/icons/index.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
+  import { TileIconType, type TileIcon } from "#lib/api/types/tiles.ts";
 
   import Button from "../input/Button.svelte";
 

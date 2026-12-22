@@ -1,7 +1,7 @@
 // Tauri doesn't have a Node.js server to do proper SSR
 // so we will use adapter-static to prerender the app (SSG)
 
-import { getServerPort } from "$lib/api/server";
+import { getServerPort } from "#lib/api/serverActions.ts";
 
 import type { LayoutLoad } from "./$types";
 

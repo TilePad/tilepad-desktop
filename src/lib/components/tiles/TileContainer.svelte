@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Snippet } from "svelte";
-  import type { TilePosition } from "$lib/api/types/tiles";
+  import type { TilePosition } from "#lib/api/types/tiles.ts";
 
   import { DESIRED_TILE_WIDTH } from "./TileGrid.svelte";
 
@@ -49,8 +49,7 @@
 </script>
 
 <div
-  class:tile-container--resizing={resizing}
-  class="tile-container"
+  class={["tile-container", { "tile-container--resizing": resizing }]}
   style="--tile-size-adjustment: {sizeAdjust}; --tile-width: {tileWidth}px; --tile-height: {tileHeight}px; --tile-x: {tileX}px; --tile-y: {tileY}px; --tile-z: {tileZ}"
 >
   {@render children?.()}

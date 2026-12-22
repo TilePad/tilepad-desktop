@@ -1,44 +1,44 @@
 <script lang="ts">
-  import type { TileId } from "$lib/api/types/tiles";
-  import type { PluginId } from "$lib/api/types/plugin";
-  import type { FolderId } from "$lib/api/types/folders";
-  import type { ActionId, ActionCategory } from "$lib/api/types/actions";
-  import type { ActionCategoryData } from "$lib/components/actions/ActionCategory.svelte";
+  import type { TileId } from "#lib/api/types/tiles.ts";
+  import type { PluginId } from "#lib/api/types/plugin.ts";
+  import type { FolderId } from "#lib/api/types/folders.ts";
+  import type { ActionId, ActionCategory } from "#lib/api/types/actions.ts";
+  import type { ActionCategoryData } from "#lib/components/actions/ActionCategory.svelte";
 
   import { watch } from "runed";
   import { toast } from "svelte-sonner";
   import { fly } from "svelte/transition";
-  import Aside from "$lib/components/Aside.svelte";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { createFoldersQuery } from "$lib/api/folders";
-  import { createActionsQuery } from "$lib/api/actions";
-  import { getErrorMessage } from "$lib/api/utils/error";
-  import { createProfilesQuery } from "$lib/api/profiles";
-  import { getPluginAssetPath } from "$lib/api/utils/url";
-  import { toastErrorMessage } from "$lib/api/utils/error";
-  import TileGrid from "$lib/components/tiles/TileGrid.svelte";
-  import { serverContext } from "$lib/contexts/server.context";
+  import Aside from "#lib/components/Aside.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { createFoldersQuery } from "#lib/api/folders/index.ts";
+  import { createActionsQuery } from "#lib/api/actions/index.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
+  import { createProfilesQuery } from "#lib/api/profiles/index.ts";
+  import { getPluginAssetPath } from "#lib/api/utils/url.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
+  import TileGrid from "#lib/components/tiles/TileGrid.svelte";
+  import { serverContext } from "#lib/contexts/serverContext.context.ts";
   import RightArrowIcon from "~icons/solar/alt-arrow-right-linear";
-  import TileEditor from "$lib/components/tiles/TileEditor.svelte";
-  import { TileIconType, type TileIcon } from "$lib/api/types/tiles";
-  import SkeletonList from "$lib/components/skeleton/SkeletonList.svelte";
-  import ActionsSidebar from "$lib/components/actions/ActionsSidebar.svelte";
-  import FolderSelector from "$lib/components/folders/FolderSelector.svelte";
-  import DeleteTileDialog from "$lib/components/tiles/DeleteTileDialog.svelte";
-  import ProfileSelector from "$lib/components/profiles/ProfileSelector.svelte";
-  import { getFolderContext } from "$lib/components/folders/FolderProvider.svelte";
-  import CreateFolderDialog from "$lib/components/folders/CreateFolderDialog.svelte";
-  import TileDraggingProvider from "$lib/components/tiles/TileDraggingProvider.svelte";
-  import { getProfileContext } from "$lib/components/profiles/ProfilesProvider.svelte";
-  import CreateProfileDialog from "$lib/components/profiles/CreateProfileDialog.svelte";
-  import FolderSelectorSettings from "$lib/components/folders/FolderSelectorSettings.svelte";
-  import ProfileSelectorSettings from "$lib/components/profiles/ProfileSelectorSettings.svelte";
+  import TileEditor from "#lib/components/tiles/TileEditor.svelte";
+  import { TileIconType, type TileIcon } from "#lib/api/types/tiles.ts";
+  import SkeletonList from "#lib/components/skeleton/SkeletonList.svelte";
+  import ActionsSidebar from "#lib/components/actions/ActionsSidebar.svelte";
+  import FolderSelector from "#lib/components/folders/FolderSelector.svelte";
+  import DeleteTileDialog from "#lib/components/tiles/DeleteTileDialog.svelte";
+  import ProfileSelector from "#lib/components/profiles/ProfileSelector.svelte";
+  import { getFolderContext } from "#lib/components/folders/FolderProvider.svelte";
+  import CreateFolderDialog from "#lib/components/folders/CreateFolderDialog.svelte";
+  import TileDraggingProvider from "#lib/components/tiles/TileDraggingProvider.svelte";
+  import { getProfileContext } from "#lib/components/profiles/ProfilesProvider.svelte";
+  import CreateProfileDialog from "#lib/components/profiles/CreateProfileDialog.svelte";
+  import FolderSelectorSettings from "#lib/components/folders/FolderSelectorSettings.svelte";
+  import ProfileSelectorSettings from "#lib/components/profiles/ProfileSelectorSettings.svelte";
   import {
     createTilesQuery,
     createCreateTileMutation,
     createDeleteTileMutation,
     createUpdateTilePositionMutation,
-  } from "$lib/api/tiles";
+  } from "#lib/api/tiles/index.ts";
 
   const i18n = i18nContext.get();
 

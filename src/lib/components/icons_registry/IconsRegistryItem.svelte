@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
 
   type Props = {
     name: string;
@@ -24,7 +24,7 @@
   const i18n = i18nContext.get();
 </script>
 
-<button onclick={onClick} class="item" class:item--selected={selected}>
+<button onclick={onClick} class={["item", { "item--selected": selected }]}>
   <p class="name">{name}</p>
   <p class="description">{description}</p>
 

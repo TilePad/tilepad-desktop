@@ -1,13 +1,17 @@
 <script lang="ts">
-  import type { TileId, TileModel, TilePosition } from "$lib/api/types/tiles";
+  import type {
+    TileId,
+    TileModel,
+    TilePosition,
+  } from "#lib/api/types/tiles.ts";
 
   import { useDebounce } from "runed";
-  import { type ResizeEventDetail } from "$lib/utils/resizable";
-  import { createUpdateTilePositionMutation } from "$lib/api/tiles/tiles.mutations";
+  import { type ResizeEventDetail } from "#lib/utils/resizable.ts";
+  import { createUpdateTilePositionMutation } from "#lib/api/tiles/tiles.mutations.ts";
   import {
     type DisplayContext,
     CONTROLLER_DEVICE_ID,
-  } from "$lib/api/types/plugin";
+  } from "#lib/api/types/plugin.ts";
 
   import TileIcon from "./TileIcon.svelte";
   import EmptyTile from "./EmptyTile.svelte";
@@ -171,8 +175,7 @@
     onclick={onClick}
     style="--tile-border-color: {config.icon_options.border_color}"
     bind:this={button}
-    class="tile"
-    class:tile--dragging={dragging}
+    class={["tile", { "tile--dragging": dragging }]}
     aria-roledescription="button"
     data-drop-zone="filledTile"
     data-row={tile.position.row}

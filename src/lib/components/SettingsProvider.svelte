@@ -13,10 +13,10 @@
 </script>
 
 <script lang="ts">
-  import type { SettingsConfig } from "$lib/api/types/settings";
+  import type { SettingsConfig } from "#lib/api/types/settings.ts";
 
   import { watch } from "runed";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
 
   type Props = {
     settings: SettingsConfig;

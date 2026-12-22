@@ -1,12 +1,12 @@
 <script lang="ts">
-  import type { TileId } from "$lib/api/types/tiles";
-  import type { FolderId } from "$lib/api/types/folders";
-  import type { ProfileId } from "$lib/api/types/profiles";
+  import type { TileId } from "#lib/api/types/tiles.ts";
+  import type { FolderId } from "#lib/api/types/folders.ts";
+  import type { ProfileId } from "#lib/api/types/profiles.ts";
 
-  import { createTileQuery } from "$lib/api/tiles";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { createActionQuery } from "$lib/api/actions";
-  import { getErrorMessage } from "$lib/api/utils/error";
+  import { createTileQuery } from "#lib/api/tiles/index.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { createActionQuery } from "#lib/api/actions/index.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
   import SolarCloseCircleBold from "~icons/solar/close-circle-bold";
 
   import Aside from "../Aside.svelte";
@@ -41,19 +41,19 @@
 </script>
 
 {#if tileQuery.isSuccess && tileQuery.data}
-  {@const tile = tileQuery.data}
-  {@const ctx = {
+  {const tile = $derived(tileQuery.data)}
+  {const ctx = $derived({
     profile_id: profileId,
     folder_id: tile.folder_id,
     plugin_id: tile.plugin_id,
     action_id: tile.action_id,
     tile_id: tile.id,
-  }}
+  })}
 
   <div class="header">
     <div>
       {#if actionQuery.isSuccess && actionQuery.data}
-        {@const action = actionQuery.data}
+        {const action = $derived(actionQuery.data)}
         {#if action.inspector !== null}
           <p class="titlebar__name">
             <b>{action.category_label}</b>: {action.label}
@@ -83,7 +83,7 @@
 
     <div class="action-area">
       {#if actionQuery.isSuccess && actionQuery.data}
-        {@const action = actionQuery.data}
+        {const action = $derived(actionQuery.data)}
         {#if action.inspector !== null}
           <div class="inspector">
             <PropertyInspector {ctx} inspector={action.inspector} />

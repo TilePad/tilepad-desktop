@@ -1,10 +1,10 @@
 <script lang="ts">
-  import type { PluginId } from "$lib/api/types/plugin";
+  import type { PluginId } from "#lib/api/types/plugin.ts";
 
   import { fade } from "svelte/transition";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { getErrorMessage } from "$lib/api/utils/error";
-  import { persistedState } from "$lib/utils/localStorage.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
+  import { persistedState } from "#lib/utils/localStorage.svelte.ts";
   import SolarAltArrowLeftOutline from "~icons/solar/alt-arrow-left-outline";
   import SolarAltArrowRightOutline from "~icons/solar/alt-arrow-right-outline";
   import SolarTrashBinTrashBoldDuotone from "~icons/solar/trash-bin-trash-bold-duotone";
@@ -108,8 +108,7 @@
 </script>
 
 <div
-  class="sidebar"
-  class:sidebar--expanded={sidebarExpanded}
+  class={["sidebar", { "sidebar--expanded": sidebarExpanded }]}
   data-drop-zone="sidebar"
 >
   <button class="sidebar-expand" onclick={onToggleExpanded}>

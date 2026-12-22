@@ -1,11 +1,11 @@
 <script lang="ts">
-  import type { Icon, IconPackId } from "$lib/api/types/icons";
+  import type { Icon, IconPackId } from "#lib/api/types/icons.ts";
 
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { createIconPacksQuery } from "$lib/api/icons";
-  import { getIconAssetPath } from "$lib/api/utils/url";
-  import { getErrorMessage } from "$lib/api/utils/error";
-  import { serverContext } from "$lib/contexts/server.context";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { createIconPacksQuery } from "#lib/api/icons/index.ts";
+  import { getIconAssetPath } from "#lib/api/utils/url.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
+  import { serverContext } from "#lib/contexts/serverContext.context.ts";
 
   import type { IconGridItem } from "./IconsGrid.svelte";
 

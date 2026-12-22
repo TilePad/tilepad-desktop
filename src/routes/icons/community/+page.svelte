@@ -1,17 +1,17 @@
 <script lang="ts">
-  import type { IconRegistryEntry } from "$lib/api/types/icons_registry";
+  import type { IconRegistryEntry } from "#lib/api/types/icons_registry.ts";
 
   import { resolve } from "$app/paths";
-  import Aside from "$lib/components/Aside.svelte";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { createIconPacksQuery } from "$lib/api/icons";
-  import { getErrorMessage } from "$lib/api/utils/error";
+  import Aside from "#lib/components/Aside.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
+  import { createIconPacksQuery } from "#lib/api/icons/index.ts";
   import SolarBoxBoldDuotone from "~icons/solar/box-bold-duotone";
   import SolarShopBoldDuotone from "~icons/solar/shop-bold-duotone";
-  import { createIconPackRegistryQuery } from "$lib/api/icons_registry";
-  import SkeletonList from "$lib/components/skeleton/SkeletonList.svelte";
-  import IconsRegistryItem from "$lib/components/icons_registry/IconsRegistryItem.svelte";
-  import IconsRegistryViewer from "$lib/components/icons_registry/IconsRegistryViewer.svelte";
+  import SkeletonList from "#lib/components/skeleton/SkeletonList.svelte";
+  import { createIconPackRegistryQuery } from "#lib/api/icons_registry/index.ts";
+  import IconsRegistryItem from "#lib/components/icons_registry/IconsRegistryItem.svelte";
+  import IconsRegistryViewer from "#lib/components/icons_registry/IconsRegistryViewer.svelte";
 
   const i18n = i18nContext.get();
 
@@ -45,12 +45,11 @@
 <div class="layout">
   <div class="header">
     <div class="nav">
-      <a class="tab" href={resolve("/icons")}>
-        <SolarBoxBoldDuotone />
+      <a class="tab" href={resolve("icons")}
+        ><SolarBoxBoldDuotone /> {i18n.f("installed")}</a
+      >
 
-        {i18n.f("installed")}
-      </a>
-      <a class="tab tab--active" href={resolve("/icons/community")}>
+      <a class="tab tab--active" href={resolve("icons/community")}>
         <SolarShopBoldDuotone />
         {i18n.f("community_icon_packs")}
       </a>
@@ -80,10 +79,14 @@
     </Aside>
   {:else if iconPacksQuery.isSuccess}
     <div
-      class="plugins-wrapper"
-      class:plugins-wrapper--split={activeId !== null}
+      class={[
+        "plugins-wrapper",
+        { "plugins-wrapper--split": activeId !== null },
+      ]}
     >
-      <div class="plugins-list" class:plugins-list--split={activeId !== null}>
+      <div
+        class={["plugins-list", { "plugins-list--split": activeId !== null }]}
+      >
         {#each filteredRegistry as item (item.id)}
           <IconsRegistryItem
             name={item.name}

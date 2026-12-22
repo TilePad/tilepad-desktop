@@ -7,7 +7,7 @@
 </script>
 
 <script lang="ts">
-  import { createVirtualizer } from "$lib/utils/virtualization.svelte";
+  import { createVirtualizer } from "#lib/utils/virtualization.svelte.ts";
 
   type Props = {
     /** Available items for the grid */

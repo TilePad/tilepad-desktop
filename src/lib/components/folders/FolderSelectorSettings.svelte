@@ -1,17 +1,17 @@
 <script lang="ts">
-  import type { ProfileId } from "$lib/api/types/profiles";
-  import type { FolderModel } from "$lib/api/types/folders";
+  import type { ProfileId } from "#lib/api/types/profiles.ts";
+  import type { FolderModel } from "#lib/api/types/folders.ts";
 
   import { useDebounce } from "runed";
   import { mergeProps } from "bits-ui";
-  import { queryClient } from "$lib/api/client";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { queryClient } from "#lib/api/client.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import SettingsIcon from "~icons/solar/settings-bold";
   import {
     updateFolderRows,
     updateFolderColumns,
     createSetFolderConfigMutation,
-  } from "$lib/api/folders";
+  } from "#lib/api/folders/index.ts";
 
   import Tooltip from "../Tooltip.svelte";
   import Button from "../input/Button.svelte";

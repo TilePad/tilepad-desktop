@@ -1,12 +1,12 @@
 <script lang="ts">
-  import type { IconPackId } from "$lib/api/types/icons";
-  import type { IconRegistryEntry } from "$lib/api/types/icons_registry";
+  import type { IconPackId } from "#lib/api/types/icons.ts";
+  import type { IconRegistryEntry } from "#lib/api/types/icons_registry.ts";
 
   import { toast } from "svelte-sonner";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { toastErrorMessage } from "$lib/api/utils/error";
-  import { createUninstallIconPack } from "$lib/api/icons";
-  import { createUpdatePlugin } from "$lib/api/plugins_registry";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
+  import { createUninstallIconPack } from "#lib/api/icons/index.ts";
+  import { createUpdatePlugin } from "#lib/api/plugins_registry/index.ts";
 
   import Button from "../input/Button.svelte";
 

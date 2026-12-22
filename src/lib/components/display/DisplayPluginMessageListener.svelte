@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { DisplayContext } from "$lib/api/types/plugin";
+  import type { DisplayContext } from "#lib/api/types/plugin.ts";
 
   import { onMount, type Snippet } from "svelte";
   import { listen } from "@tauri-apps/api/event";

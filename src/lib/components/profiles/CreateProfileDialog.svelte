@@ -1,10 +1,10 @@
 <script lang="ts">
-  import type { ProfileId } from "$lib/api/types/profiles";
+  import type { ProfileId } from "#lib/api/types/profiles.ts";
 
   import { toast } from "svelte-sonner";
-  import { createProfile } from "$lib/api/profiles";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { toastErrorMessage } from "$lib/api/utils/error";
+  import { createProfile } from "#lib/api/profiles/index.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
   import SolarUserPlusBold from "~icons/solar/user-plus-bold";
 
   import type { DialogProps } from "../dialog/Dialog.svelte";

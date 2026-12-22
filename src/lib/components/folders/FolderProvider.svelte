@@ -22,17 +22,17 @@
 
 <!-- Provider for profiles, loads the active default profile, creates one if missing -->
 <script lang="ts">
-  import type { FolderId, FolderModel } from "$lib/api/types/folders";
+  import type { FolderId, FolderModel } from "#lib/api/types/folders.ts";
 
   import { type Snippet } from "svelte";
   import { watch, Context } from "runed";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { getErrorMessage } from "$lib/api/utils/error";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
   import {
     createFolderQuery,
     createFoldersQuery,
     createCreateFolderMutation,
-  } from "$lib/api/folders";
+  } from "#lib/api/folders/index.ts";
 
   import Aside from "../Aside.svelte";
   import SkeletonList from "../skeleton/SkeletonList.svelte";

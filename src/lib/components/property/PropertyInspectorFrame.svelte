@@ -1,11 +1,14 @@
 <script lang="ts">
-  import { getPluginAssetPath } from "$lib/api/utils/url";
-  import { serverContext } from "$lib/contexts/server.context";
-  import { openPluginInspector, closePluginInspector } from "$lib/api/plugins";
+  import { getPluginAssetPath } from "#lib/api/utils/url.ts";
+  import { serverContext } from "#lib/contexts/serverContext.context.ts";
+  import {
+    openPluginInspector,
+    closePluginInspector,
+  } from "#lib/api/plugins/index.ts";
   import {
     type InspectorContext,
     encodeInspectorContext,
-  } from "$lib/api/types/plugin";
+  } from "#lib/api/types/plugin.ts";
 
   import type { PropertyInspectorMessage } from "./propertyInspectorMessage";
 

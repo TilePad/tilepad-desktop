@@ -3,7 +3,7 @@
   import type { HTMLButtonAttributes } from "svelte/elements";
 
   import { scale } from "svelte/transition";
-  import { iframeBlocker } from "$lib/utils/iframeBlocker.svelte";
+  import { iframeBlocker } from "#lib/utils/iframeBlocker.svelte.ts";
   import {
     Popover,
     type PopoverRootProps,

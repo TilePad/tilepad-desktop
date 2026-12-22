@@ -2,7 +2,7 @@
   import type { ComponentProps } from "svelte";
 
   import { Tooltip } from "bits-ui";
-  import { LabelAlign } from "$lib/api/types/tiles";
+  import { LabelAlign } from "#lib/api/types/tiles.ts";
   import { defineMeta } from "@storybook/addon-svelte-csf";
 
   import TileNameSettingsPopover from "./TileNameSettingsPopover.svelte";

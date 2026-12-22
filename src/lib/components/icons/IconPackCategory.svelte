@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Icon } from "$lib/api/types/icons";
+  import type { Icon } from "#lib/api/types/icons.ts";
 
   import ArrowDownIcon from "~icons/solar/alt-arrow-down-outline";
   import ArrowRightIcon from "~icons/solar/alt-arrow-right-outline";

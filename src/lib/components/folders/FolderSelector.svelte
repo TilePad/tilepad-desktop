@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import FolderIcon from "~icons/solar/folder-2-bold-duotone";
   import DownArrowIcon from "~icons/solar/alt-arrow-down-bold";
-  import { type FolderId, type FolderModel } from "$lib/api/types/folders";
+  import { type FolderId, type FolderModel } from "#lib/api/types/folders.ts";
 
   import Button from "../input/Button.svelte";
   import Select, { type Option } from "../input/Select.svelte";

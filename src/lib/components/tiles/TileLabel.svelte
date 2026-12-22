@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { LabelAlign } from "$lib/api/types/tiles";
+  import type { LabelAlign } from "#lib/api/types/tiles.ts";
 
   type Props = {
     enabled: boolean;
@@ -33,13 +33,17 @@
 {#if enabled && label.length > 0}
   <div class="label-container" data-align={align}>
     <p
-      class="label"
+      class={[
+        "label",
+        {
+          "label--bold": bold,
+          "label--italic": italic,
+          "label--underline": underline,
+          "label--outline": outline,
+        },
+      ]}
       style="font-size: calc({font_size}pt * var(--tile-size-adjustment)); font-family: {font}, 'Roboto'; color: {color}; --outline-color: {outline_color};"
       data-align={align}
-      class:label--bold={bold}
-      class:label--italic={italic}
-      class:label--underline={underline}
-      class:label--outline={outline}
     >
       {label}
     </p>

@@ -7,7 +7,7 @@
     resizeHandle,
     ResizeDirection,
     type ResizeEventDetail,
-  } from "$lib/utils/resizable";
+  } from "#lib/utils/resizable.ts";
 
   type Props = {
     distanceThreshold: number;
@@ -52,74 +52,74 @@
 
 <span
   class="handle handle--vertical handle--top"
-  use:resizeHandle={{
+  {@attach resizeHandle(() => ({
     direction: ResizeDirection.VERTICAL,
     distanceThreshold,
     onResize: handleResizeVerticalTop,
-  }}
+  }))}
 ></span>
 
 <span
   class="handle handle--vertical handle--bottom"
-  use:resizeHandle={{
+  {@attach resizeHandle(() => ({
     direction: ResizeDirection.VERTICAL,
     distanceThreshold,
     onResize: handleResizeVerticalBottom,
-  }}
+  }))}
 ></span>
 
 <span
   class="handle handle--horizontal handle--left"
-  use:resizeHandle={{
+  {@attach resizeHandle(() => ({
     direction: ResizeDirection.HORIZONTAL,
     distanceThreshold,
     onResize: handleResizeHorizontalLeft,
-  }}
+  }))}
 ></span>
 
 <span
   class="handle handle--corner handle--corner-top-left"
-  use:resizeHandle={{
+  {@attach resizeHandle(() => ({
     direction: ResizeDirection.DIAGONAL,
     distanceThreshold,
     onResize: considerResizeDiagonalLeftTop,
-  }}
+  }))}
 ></span>
 
 <span
   class="handle handle--corner handle--corner-bottom-left"
-  use:resizeHandle={{
+  {@attach resizeHandle(() => ({
     direction: ResizeDirection.DIAGONAL,
     distanceThreshold,
     onResize: considerResizeDiagonalLeftBottom,
-  }}
+  }))}
 ></span>
 
 <span
   class="handle handle--horizontal handle--right"
-  use:resizeHandle={{
+  {@attach resizeHandle(() => ({
     direction: ResizeDirection.HORIZONTAL,
     distanceThreshold,
     onResize: handleResizeHorizontalRight,
-  }}
+  }))}
 ></span>
 
 <span
   class="handle handle--corner handle--corner-top-right"
-  use:resizeHandle={{
+  {@attach resizeHandle(() => ({
     direction: ResizeDirection.DIAGONAL,
     distanceThreshold,
     onResize: considerResizeDiagonalRightTop,
-  }}
+  }))}
 ></span>
 
 <span
   class="handle handle--corner handle--corner-bottom-right"
-  use:resizeHandle={{
+  {@attach resizeHandle(() => ({
     direction: ResizeDirection.DIAGONAL,
     distanceThreshold,
     onResize: considerResizeDiagonalRightBottom,
-  }}
+  }))}
 ></span>
 
 <style>

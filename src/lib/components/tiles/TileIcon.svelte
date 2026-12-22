@@ -1,18 +1,18 @@
 <script lang="ts">
-  import type { DisplayContext } from "$lib/api/types/plugin";
+  import type { DisplayContext } from "#lib/api/types/plugin.ts";
 
-  import { sendPluginDisplayMessage } from "$lib/api/plugins";
-  import { serverContext } from "$lib/contexts/server.context";
+  import { sendPluginDisplayMessage } from "#lib/api/plugins/index.ts";
+  import { serverContext } from "#lib/contexts/serverContext.context.ts";
   import {
     TileIconType,
     type TileIcon,
     type TileIconOptions,
-  } from "$lib/api/types/tiles";
+  } from "#lib/api/types/tiles.ts";
   import {
     getIconAssetPath,
     getPluginAssetPath,
     getUploadedIconAssetPath,
-  } from "$lib/api/utils/url";
+  } from "#lib/api/utils/url.ts";
 
   import Display from "../display/Display.svelte";
 
@@ -73,8 +73,7 @@
   />
 {:else if src !== null}
   <img
-    class="tile__icon"
-    class:tile__icon--error={error}
+    class={["tile__icon", { "tile__icon--error": error }]}
     {src}
     alt="Tile Icon"
     onerror={onError}
