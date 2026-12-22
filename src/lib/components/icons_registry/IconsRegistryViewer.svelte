@@ -95,7 +95,7 @@
         })}
       </Aside>
     {:else if manifestQuery.isSuccess}
-      {@const manifest = manifestQuery.data}
+      {const manifest = $derived(manifestQuery.data)}
       <div class="head">
         <div>
           <h2>{item.name}</h2>
@@ -146,9 +146,11 @@
         values: { error: getErrorMessage(readmeQuery.error) },
       })}
     {:else if readmeQuery.isSuccess}
-      {@const markdown = replaceMarkdownRelativeUrls(
-        readmeQuery.data.readme,
-        readmeQuery.data.baseURL,
+      {const markdown = $derived(
+        replaceMarkdownRelativeUrls(
+          readmeQuery.data.readme,
+          readmeQuery.data.baseURL,
+        ),
       )}
       <Markdown source={markdown} />
     {/if}

@@ -67,7 +67,7 @@
 </script>
 
 {#if currentState}
-  {@const update = currentState.update}
+  {const update = $derived(currentState.update)}
   <UpdaterPrompt
     update={currentState.update}
     state={currentState.state}

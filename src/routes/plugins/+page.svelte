@@ -4,19 +4,19 @@
   import { resolve } from "$app/paths";
   import { toast } from "svelte-sonner";
   import Aside from "#lib/components/Aside.svelte";
-  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import { compare as semverCompare } from "semver-ts";
-  import { createPluginsQuery } from "#lib/api/plugins/index.ts";
-  import { getErrorMessage } from "#lib/api/utils/error.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import { createMutation } from "@tanstack/svelte-query";
-  import { getPluginAssetPath } from "#lib/api/utils/url.ts";
   import Button from "#lib/components/input/Button.svelte";
-  import { serverContext } from "#lib/contexts/serverContext.context.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
+  import { getPluginAssetPath } from "#lib/api/utils/url.ts";
+  import { createPluginsQuery } from "#lib/api/plugins/index.ts";
   import SolarBoxBoldDuotone from "~icons/solar/box-bold-duotone";
   import SolarShopBoldDuotone from "~icons/solar/shop-bold-duotone";
   import PluginCard from "#lib/components/plugins/PluginCard.svelte";
-  import { getLatestPluginVersions } from "#lib/api/plugins_registry/index.ts";
+  import { serverContext } from "#lib/contexts/serverContext.context.ts";
   import SkeletonList from "#lib/components/skeleton/SkeletonList.svelte";
+  import { getLatestPluginVersions } from "#lib/api/plugins_registry/index.ts";
   import { getSettingsContext } from "#lib/components/SettingsProvider.svelte";
   import ManualImportPlugin from "#lib/components/plugins/ManualImportPlugin.svelte";
 
@@ -103,14 +103,16 @@
       <div class="plugins">
         {#each pluginsQuery.data as plugin (plugin.manifest.plugin.id)}
           {#if !plugin.manifest.plugin.internal || import.meta.env.DEV}
-            {@const latestManifest = checkUpdatesMutation.data?.find(
-              (entry) =>
-                entry.manifest.plugin.id === plugin.manifest.plugin.id &&
-                // Ignore if version already matches
-                entry.manifest.plugin.version !==
-                  plugin.manifest.plugin.version,
+            {const latestManifest = $derived(
+              checkUpdatesMutation.data?.find(
+                (entry) =>
+                  entry.manifest.plugin.id === plugin.manifest.plugin.id &&
+                  // Ignore if version already matches
+                  entry.manifest.plugin.version !==
+                    plugin.manifest.plugin.version,
+              ),
             )}
-            {@const manifest = plugin.manifest.plugin}
+            {const manifest = $derived(plugin.manifest.plugin)}
 
             <PluginCard
               id={manifest.id}

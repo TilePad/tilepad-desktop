@@ -41,19 +41,19 @@
 </script>
 
 {#if tileQuery.isSuccess && tileQuery.data}
-  {@const tile = tileQuery.data}
-  {@const ctx = {
+  {const tile = $derived(tileQuery.data)}
+  {const ctx = $derived({
     profile_id: profileId,
     folder_id: tile.folder_id,
     plugin_id: tile.plugin_id,
     action_id: tile.action_id,
     tile_id: tile.id,
-  }}
+  })}
 
   <div class="header">
     <div>
       {#if actionQuery.isSuccess && actionQuery.data}
-        {@const action = actionQuery.data}
+        {const action = $derived(actionQuery.data)}
         {#if action.inspector !== null}
           <p class="titlebar__name">
             <b>{action.category_label}</b>: {action.label}
@@ -83,7 +83,7 @@
 
     <div class="action-area">
       {#if actionQuery.isSuccess && actionQuery.data}
-        {@const action = actionQuery.data}
+        {const action = $derived(actionQuery.data)}
         {#if action.inspector !== null}
           <div class="inspector">
             <PropertyInspector {ctx} inspector={action.inspector} />

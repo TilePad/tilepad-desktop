@@ -79,7 +79,7 @@
       <div class="devices-wrapper">
         <div class="devices">
           {#each devices.data as device (device.id)}
-            {@const connected = isDeviceConnected(device.id)}
+            {const connected = $derived(isDeviceConnected(device.id))}
             <FoldersLoader profileId={device.profile_id}>
               {#snippet content({ folders })}
                 <DeviceCard
