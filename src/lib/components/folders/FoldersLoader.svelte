@@ -1,8 +1,8 @@
 <script lang="ts">
   import type { Snippet } from "svelte";
-  import type { FolderModel } from "$lib/api/types/folders";
+  import type { FolderModel } from "#lib/api/types/folders.ts";
 
-  import { createFoldersQuery } from "$lib/api/folders";
+  import { createFoldersQuery } from "#lib/api/folders/index.ts";
 
   type Props = {
     profileId: string;

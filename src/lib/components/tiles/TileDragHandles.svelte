@@ -7,7 +7,7 @@
     resizeHandle,
     ResizeDirection,
     type ResizeEventDetail,
-  } from "$lib/utils/resizable";
+  } from "#lib/utils/resizable.ts";
 
   type Props = {
     distanceThreshold: number;

@@ -1,17 +1,17 @@
 <script lang="ts">
   import { Tooltip } from "bits-ui";
-  import { queryClient } from "$lib/api/client";
-  import RootLayout from "$lib/layouts/RootLayout.svelte";
-  import Header from "$lib/components/layout/Header.svelte";
-  import AppToaster from "$lib/components/AppToaster.svelte";
+  import { queryClient } from "#lib/api/client.ts";
+  import RootLayout from "#lib/layouts/RootLayout.svelte";
+  import Header from "#lib/components/layout/Header.svelte";
+  import AppToaster from "#lib/components/AppToaster.svelte";
   import { QueryClientProvider } from "@tanstack/svelte-query";
-  import { serverContext } from "$lib/contexts/server.context";
-  import SettingsLoader from "$lib/components/SettingsLoader.svelte";
-  import I18nProvider from "$lib/components/i18n/I18nProvider.svelte";
+  import { serverContext } from "#lib/contexts/serverContext.context.ts";
+  import SettingsLoader from "#lib/components/SettingsLoader.svelte";
+  import I18nProvider from "#lib/components/i18n/I18nProvider.svelte";
   import { SvelteQueryDevtools } from "@tanstack/svelte-query-devtools";
-  import SettingsProvider from "$lib/components/SettingsProvider.svelte";
-  import DeviceRequests from "$lib/components/devices/DeviceRequests.svelte";
-  import UpdateNotification from "$lib/components/update/UpdateNotification.svelte";
+  import SettingsProvider from "#lib/components/SettingsProvider.svelte";
+  import DeviceRequests from "#lib/components/devices/DeviceRequests.svelte";
+  import UpdateNotification from "#lib/components/update/UpdateNotification.svelte";
 
   import type { LayoutProps } from "./$types";
 

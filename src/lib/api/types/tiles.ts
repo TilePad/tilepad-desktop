@@ -1,4 +1,4 @@
-import type { DeepPartial } from "$lib/types";
+import type { DeepPartial } from "#lib/types.ts";
 
 import type { Uuid } from "./shared";
 import type { PluginId } from "./plugin";

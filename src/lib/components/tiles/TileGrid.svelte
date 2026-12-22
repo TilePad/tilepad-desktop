@@ -3,7 +3,7 @@
 </script>
 
 <script lang="ts">
-  import type { TileId, TileModel } from "$lib/api/types/tiles";
+  import type { TileId, TileModel } from "#lib/api/types/tiles.ts";
 
   import EmptyTile from "./EmptyTile.svelte";
   import FilledTile from "./FilledTile.svelte";

@@ -1,12 +1,12 @@
 <script lang="ts">
-  import type { TileId } from "$lib/api/types/tiles";
-  import type { FolderId } from "$lib/api/types/folders";
-  import type { ProfileId } from "$lib/api/types/profiles";
+  import type { TileId } from "#lib/api/types/tiles.ts";
+  import type { FolderId } from "#lib/api/types/folders.ts";
+  import type { ProfileId } from "#lib/api/types/profiles.ts";
 
-  import { createTileQuery } from "$lib/api/tiles";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { createActionQuery } from "$lib/api/actions";
-  import { getErrorMessage } from "$lib/api/utils/error";
+  import { createTileQuery } from "#lib/api/tiles/index.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { createActionQuery } from "#lib/api/actions/index.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
   import SolarCloseCircleBold from "~icons/solar/close-circle-bold";
 
   import Aside from "../Aside.svelte";

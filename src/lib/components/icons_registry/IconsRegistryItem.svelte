@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
 
   type Props = {
     name: string;

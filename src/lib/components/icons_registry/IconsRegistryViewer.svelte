@@ -1,19 +1,19 @@
 <script lang="ts">
-  import type { IconPackManifest } from "$lib/api/types/icons";
-  import type { IconRegistryEntry } from "$lib/api/types/icons_registry";
+  import type { IconPackManifest } from "#lib/api/types/icons.ts";
+  import type { IconRegistryEntry } from "#lib/api/types/icons_registry.ts";
 
   import { toast } from "svelte-sonner";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import { compare as semverCompare } from "semver-ts";
-  import { createUninstallIconPack } from "$lib/api/icons";
-  import { replaceMarkdownRelativeUrls } from "$lib/utils/markdown";
-  import { getErrorMessage, toastErrorMessage } from "$lib/api/utils/error";
+  import { createUninstallIconPack } from "#lib/api/icons/index.ts";
+  import { replaceMarkdownRelativeUrls } from "#lib/utils/markdown.ts";
+  import { getErrorMessage, toastErrorMessage } from "#lib/api/utils/error.ts";
   import {
     createUpdateIconPack,
     createIconPackReadmeQuery,
     createIconPackManifestQuery,
     createInstallIconPackFromRegistry,
-  } from "$lib/api/icons_registry";
+  } from "#lib/api/icons_registry/index.ts";
 
   import Aside from "../Aside.svelte";
   import Button from "../input/Button.svelte";

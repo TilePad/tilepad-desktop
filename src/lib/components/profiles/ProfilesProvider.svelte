@@ -29,17 +29,17 @@
 
 <!-- Provider for profiles, loads the active default profile, creates one if missing -->
 <script lang="ts">
-  import type { ProfileId, ProfileModel } from "$lib/api/types/profiles";
+  import type { ProfileId, ProfileModel } from "#lib/api/types/profiles.ts";
 
   import { type Snippet } from "svelte";
   import { watch, Context } from "runed";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { getErrorMessage } from "$lib/api/utils/error";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
   import {
     createProfileQuery,
     createProfilesQuery,
     createCreateProfileMutation,
-  } from "$lib/api/profiles";
+  } from "#lib/api/profiles/index.ts";
 
   import Aside from "../Aside.svelte";
   import SkeletonList from "../skeleton/SkeletonList.svelte";

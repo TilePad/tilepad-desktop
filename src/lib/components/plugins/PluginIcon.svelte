@@ -1,5 +1,5 @@
 <script lang="ts">
-  import missingLogo from "$lib/assets/missing-icon.png";
+  import missingLogo from "#lib/assets/missing-icon.png";
 
   type Props = {
     icon: string | null;

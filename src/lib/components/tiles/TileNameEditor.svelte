@@ -1,17 +1,17 @@
 <script lang="ts">
   import { watch, useDebounce } from "runed";
   import SolarEyeBold from "~icons/solar/eye-bold";
-  import { createFontsQuery } from "$lib/api/fonts";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { createFontsQuery } from "#lib/api/fonts/index.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import SolarEyeClosedBold from "~icons/solar/eye-closed-bold";
-  import { createUpdateTileLabelMutation } from "$lib/api/tiles";
+  import { createUpdateTileLabelMutation } from "#lib/api/tiles/index.ts";
   import {
     LabelAlign,
     UpdateKind,
     type TileId,
     type TileLabel,
     type TileConfig,
-  } from "$lib/api/types/tiles";
+  } from "#lib/api/types/tiles.ts";
 
   import Tooltip from "../Tooltip.svelte";
   import Button from "../input/Button.svelte";

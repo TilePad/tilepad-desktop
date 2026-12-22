@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { getPluginAssetPath } from "$lib/api/utils/url";
-  import { serverContext } from "$lib/contexts/server.context";
+  import { getPluginAssetPath } from "#lib/api/utils/url.ts";
+  import { serverContext } from "#lib/contexts/serverContext.context.ts";
   import {
     type DisplayContext,
     encodeDisplayContext,
-  } from "$lib/api/types/plugin";
+  } from "#lib/api/types/plugin.ts";
 
   import type { DisplayMessage } from "./displayMessage";
 

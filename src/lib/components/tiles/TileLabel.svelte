@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { LabelAlign } from "$lib/api/types/tiles";
+  import type { LabelAlign } from "#lib/api/types/tiles.ts";
 
   type Props = {
     enabled: boolean;

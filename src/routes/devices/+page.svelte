@@ -1,24 +1,24 @@
 <script lang="ts">
-  import type { FolderId } from "$lib/api/types/folders";
-  import type { ProfileId } from "$lib/api/types/profiles";
+  import type { FolderId } from "#lib/api/types/folders.ts";
+  import type { ProfileId } from "#lib/api/types/profiles.ts";
 
   import { toast } from "svelte-sonner";
-  import Aside from "$lib/components/Aside.svelte";
-  import { getConnectionInfo } from "$lib/api/server";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { createProfilesQuery } from "$lib/api/profiles";
-  import DeviceCard from "$lib/components/devices/DeviceCard.svelte";
-  import SkeletonList from "$lib/components/skeleton/SkeletonList.svelte";
-  import FoldersLoader from "$lib/components/folders/FoldersLoader.svelte";
-  import { getErrorMessage, toastErrorMessage } from "$lib/api/utils/error";
-  import DeviceConnectQR from "$lib/components/devices/DeviceConnectQR.svelte";
+  import Aside from "#lib/components/Aside.svelte";
+  import { getConnectionInfo } from "#lib/api/serverActions.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { createProfilesQuery } from "#lib/api/profiles/index.ts";
+  import DeviceCard from "#lib/components/devices/DeviceCard.svelte";
+  import SkeletonList from "#lib/components/skeleton/SkeletonList.svelte";
+  import FoldersLoader from "#lib/components/folders/FoldersLoader.svelte";
+  import { getErrorMessage, toastErrorMessage } from "#lib/api/utils/error.ts";
+  import DeviceConnectQR from "#lib/components/devices/DeviceConnectQR.svelte";
   import {
     devicesQuery,
     connectedDevicesQuery,
     createSetDeviceFolderMutation,
     createSetDeviceProfileMutation,
     createRevokeDeviceFolderMutation,
-  } from "$lib/api/devices";
+  } from "#lib/api/devices/index.ts";
 
   const i18n = i18nContext.get();
 

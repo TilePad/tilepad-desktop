@@ -1,7 +1,7 @@
 <script lang="ts" module>
-  import type { ActionId } from "$lib/api/types/actions";
+  import type { ActionId } from "#lib/api/types/actions.ts";
 
-  import { type TileId } from "$lib/api/types/tiles";
+  import { type TileId } from "#lib/api/types/tiles.ts";
 
   const tileDraggingContextKey = Symbol("TILE_DRAGGING_CONTEXT");
 
@@ -51,7 +51,7 @@
 </script>
 
 <script lang="ts">
-  import type { PluginId } from "$lib/api/types/plugin";
+  import type { PluginId } from "#lib/api/types/plugin.ts";
 
   import { getContext, setContext, type Snippet } from "svelte";
 

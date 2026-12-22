@@ -1,8 +1,8 @@
 <script lang="ts">
   import { toast } from "svelte-sonner";
-  import { installIconPack } from "$lib/api/icons";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { toastErrorMessage } from "$lib/api/utils/error";
+  import { installIconPack } from "#lib/api/icons/index.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
   import ImportIcon from "~icons/solar/import-bold-duotone";
 
   import Button from "../input/Button.svelte";

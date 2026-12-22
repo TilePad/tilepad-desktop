@@ -1,13 +1,17 @@
 <script lang="ts">
-  import type { TileId, TileModel, TilePosition } from "$lib/api/types/tiles";
+  import type {
+    TileId,
+    TileModel,
+    TilePosition,
+  } from "#lib/api/types/tiles.ts";
 
   import { useDebounce } from "runed";
-  import { type ResizeEventDetail } from "$lib/utils/resizable";
-  import { createUpdateTilePositionMutation } from "$lib/api/tiles/tiles.mutations";
+  import { type ResizeEventDetail } from "#lib/utils/resizable.ts";
+  import { createUpdateTilePositionMutation } from "#lib/api/tiles/tiles.mutations.ts";
   import {
     type DisplayContext,
     CONTROLLER_DEVICE_ID,
-  } from "$lib/api/types/plugin";
+  } from "#lib/api/types/plugin.ts";
 
   import TileIcon from "./TileIcon.svelte";
   import EmptyTile from "./EmptyTile.svelte";

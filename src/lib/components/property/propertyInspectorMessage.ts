@@ -1,4 +1,4 @@
-import type { TileIcon, TileLabel } from "$lib/api/types/tiles";
+import type { TileIcon, TileLabel } from "#lib/api/types/tiles.ts";
 
 export type PropertyInspectorMessage =
   | { type: "SEND_TO_PLUGIN"; message: object }

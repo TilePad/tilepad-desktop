@@ -9,8 +9,8 @@
 <script lang="ts">
   import type { Update } from "@tauri-apps/plugin-updater";
 
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import Button from "$lib/components/input/Button.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import Button from "#lib/components/input/Button.svelte";
   import SolarCloseCircleBold from "~icons/solar/close-circle-bold";
 
   interface Props {

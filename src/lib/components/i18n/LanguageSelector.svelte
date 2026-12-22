@@ -1,7 +1,7 @@
 <script lang="ts">
   import { Select } from "bits-ui";
   import { slide } from "svelte/transition";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import TwemojiFlagSpain from "~icons/twemoji/flag-spain";
   import DownArrow from "~icons/solar/alt-arrow-down-bold";
   import TwemojiFlagFrance from "~icons/twemoji/flag-france";

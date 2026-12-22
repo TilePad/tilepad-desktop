@@ -1,13 +1,13 @@
 <script lang="ts">
   import { watch } from "runed";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import ColorPicker from "svelte-awesome-color-picker";
   import SolarGalleryEditBoldDuotone from "~icons/solar/gallery-edit-bold-duotone";
   import {
     TileIconType,
     type TileIcon,
     type TileIconOptions,
-  } from "$lib/api/types/tiles";
+  } from "#lib/api/types/tiles.ts";
 
   import Tooltip from "../Tooltip.svelte";
   import Button from "../input/Button.svelte";

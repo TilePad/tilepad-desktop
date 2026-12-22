@@ -1,19 +1,22 @@
 <script lang="ts">
-  import type { PluginManifest } from "$lib/api/types/plugin";
-  import type { PluginRegistryEntry } from "$lib/api/types/plugins_registry";
+  import type { PluginManifest } from "#lib/api/types/plugin.ts";
+  import type { PluginRegistryEntry } from "#lib/api/types/plugins_registry.ts";
 
   import { toast } from "svelte-sonner";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import { compare as semverCompare } from "semver-ts";
-  import { createUninstallPlugin } from "$lib/api/plugins";
-  import { getErrorMessage, toastErrorMessage } from "$lib/api/utils/error";
-  import { resolveUrl, replaceMarkdownRelativeUrls } from "$lib/utils/markdown";
+  import { createUninstallPlugin } from "#lib/api/plugins/index.ts";
+  import { getErrorMessage, toastErrorMessage } from "#lib/api/utils/error.ts";
+  import {
+    resolveUrl,
+    replaceMarkdownRelativeUrls,
+  } from "#lib/utils/markdown.ts";
   import {
     createUpdatePlugin,
     createPluginReadmeQuery,
     createPluginManifestQuery,
     createInstallPluginFromRegistry,
-  } from "$lib/api/plugins_registry";
+  } from "#lib/api/plugins_registry/index.ts";
 
   import Aside from "../Aside.svelte";
   import Button from "../input/Button.svelte";

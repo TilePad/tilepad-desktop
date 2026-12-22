@@ -1,17 +1,17 @@
 <script lang="ts">
-  import type { SettingsConfig } from "$lib/api/types/settings";
+  import type { SettingsConfig } from "#lib/api/types/settings.ts";
 
   import { getVersion } from "@tauri-apps/api/app";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import { watch, resource, useDebounce } from "runed";
-  import { createSetSettingsMutation } from "$lib/api/settings";
-  import TextInput from "$lib/components/input/TextInput.svelte";
-  import CreatorSection from "$lib/components/CreatorSection.svelte";
-  import NumberInput from "$lib/components/input/NumberInput.svelte";
-  import EnabledSwitch from "$lib/components/input/EnabledSwitch.svelte";
-  import LanguageSelector from "$lib/components/i18n/LanguageSelector.svelte";
-  import { getSettingsContext } from "$lib/components/SettingsProvider.svelte";
-  import LicensesDialog from "$lib/components/liceneses/LicensesDialog.svelte";
+  import { createSetSettingsMutation } from "#lib/api/settings/index.ts";
+  import TextInput from "#lib/components/input/TextInput.svelte";
+  import CreatorSection from "#lib/components/CreatorSection.svelte";
+  import NumberInput from "#lib/components/input/NumberInput.svelte";
+  import EnabledSwitch from "#lib/components/input/EnabledSwitch.svelte";
+  import LanguageSelector from "#lib/components/i18n/LanguageSelector.svelte";
+  import { getSettingsContext } from "#lib/components/SettingsProvider.svelte";
+  import LicensesDialog from "#lib/components/liceneses/LicensesDialog.svelte";
   import SolarDocumentAddBoldDuotone from "~icons/solar/document-add-bold-duotone";
 
   const settingsContext = getSettingsContext();

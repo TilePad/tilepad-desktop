@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import jacobAvatar from "$lib/assets/avatar-64x64.png";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import jacobAvatar from "#lib/assets/avatar-64x64.png";
 
   type Props = {
     version?: string;

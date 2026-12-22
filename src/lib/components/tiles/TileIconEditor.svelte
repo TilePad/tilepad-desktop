@@ -1,15 +1,15 @@
 <script lang="ts">
-  import type { ActionWithCategory } from "$lib/api/types/actions";
+  import type { ActionWithCategory } from "#lib/api/types/actions.ts";
 
   import { watch, useDebounce } from "runed";
   import {
     type DisplayContext,
     CONTROLLER_DEVICE_ID,
-  } from "$lib/api/types/plugin";
+  } from "#lib/api/types/plugin.ts";
   import {
     createUpdateTileIconMutation,
     createUpdateTileIconOptionsMutation,
-  } from "$lib/api/tiles";
+  } from "#lib/api/tiles/index.ts";
   import {
     UpdateKind,
     type TileId,
@@ -17,7 +17,7 @@
     type TileConfig,
     type TileIconOptions,
     type TileIcon as ITileIcon,
-  } from "$lib/api/types/tiles";
+  } from "#lib/api/types/tiles.ts";
 
   import TileIcon from "./TileIcon.svelte";
   import TileLabel from "./TileLabel.svelte";

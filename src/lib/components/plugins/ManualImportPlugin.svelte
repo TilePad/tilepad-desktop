@@ -1,9 +1,9 @@
 <!-- Button to allow manually importing a plugin -->
 <script lang="ts">
   import { toast } from "svelte-sonner";
-  import { installPlugin } from "$lib/api/plugins";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { toastErrorMessage } from "$lib/api/utils/error";
+  import { installPlugin } from "#lib/api/plugins/index.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
   import SolarImportBoldDuotone from "~icons/solar/import-bold-duotone";
 
   import Button from "../input/Button.svelte";

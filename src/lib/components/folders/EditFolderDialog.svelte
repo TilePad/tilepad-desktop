@@ -1,11 +1,11 @@
 <script lang="ts">
-  import type { FolderModel } from "$lib/api/types/folders";
+  import type { FolderModel } from "#lib/api/types/folders.ts";
 
   import { watch } from "runed";
   import { toast } from "svelte-sonner";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { toastErrorMessage } from "$lib/api/utils/error";
-  import { createSetFolderNameMutation } from "$lib/api/folders";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
+  import { createSetFolderNameMutation } from "#lib/api/folders/index.ts";
 
   import type { DialogProps } from "../dialog/Dialog.svelte";
 

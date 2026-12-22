@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { LabelAlign } from "$lib/api/types/tiles";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { LabelAlign } from "#lib/api/types/tiles.ts";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import ColorPicker from "svelte-awesome-color-picker";
   import SolarTextBoldDuotone from "~icons/solar/text-bold-duotone";
   import SolarAlignTopBoldDuotone from "~icons/solar/align-top-bold-duotone";

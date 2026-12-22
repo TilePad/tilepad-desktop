@@ -1,7 +1,7 @@
 <script lang="ts">
-  import type { TileId } from "$lib/api/types/tiles";
-  import type { FolderId } from "$lib/api/types/folders";
-  import type { ProfileId } from "$lib/api/types/profiles";
+  import type { TileId } from "#lib/api/types/tiles.ts";
+  import type { FolderId } from "#lib/api/types/folders.ts";
+  import type { ProfileId } from "#lib/api/types/profiles.ts";
 
   import { Dialog } from "bits-ui";
   import { fade, slide } from "svelte/transition";

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { getErrorMessage } from "$lib/api/utils/error";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { getErrorMessage } from "#lib/api/utils/error.ts";
 
   import type { DialogProps } from "../dialog/Dialog.svelte";
 

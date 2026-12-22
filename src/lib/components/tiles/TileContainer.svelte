@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Snippet } from "svelte";
-  import type { TilePosition } from "$lib/api/types/tiles";
+  import type { TilePosition } from "#lib/api/types/tiles.ts";
 
   import { DESIRED_TILE_WIDTH } from "./TileGrid.svelte";
 

@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { getTile } from "$lib/api/tiles";
+  import { getTile } from "#lib/api/tiles/index.ts";
   import {
     type DisplayContext,
     isDisplayContextEqual,
-  } from "$lib/api/types/plugin";
+  } from "#lib/api/types/plugin.ts";
 
   import type { DisplayMessage } from "./displayMessage";
 

@@ -1,9 +1,9 @@
 <script lang="ts">
-  import type { ServerConnectionInfo } from "$lib/api/types/server";
+  import type { ServerConnectionInfo } from "#lib/api/types/server.ts";
 
   import QRCode from "@castlenine/svelte-qrcode";
-  import Aside from "$lib/components/Aside.svelte";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import Aside from "#lib/components/Aside.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
 
   type Props = {
     connectInfo: ServerConnectionInfo;

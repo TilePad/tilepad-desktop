@@ -11,7 +11,7 @@
   import { Select } from "bits-ui";
   import { slide } from "svelte/transition";
   import DownArrow from "~icons/solar/alt-arrow-down-bold";
-  import Button from "$lib/components/input/Button.svelte";
+  import Button from "#lib/components/input/Button.svelte";
 
   type Props = {
     options: T[];

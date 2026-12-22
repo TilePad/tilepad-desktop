@@ -1,12 +1,12 @@
 <script lang="ts">
-  import type { ProfileId } from "$lib/api/types/profiles";
-  import type { FolderId, FolderConfig } from "$lib/api/types/folders";
+  import type { ProfileId } from "#lib/api/types/profiles.ts";
+  import type { FolderId, FolderConfig } from "#lib/api/types/folders.ts";
 
   import { toast } from "svelte-sonner";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { toastErrorMessage } from "$lib/api/utils/error";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { toastErrorMessage } from "#lib/api/utils/error.ts";
   import SolarAddFolderBold from "~icons/solar/add-folder-bold";
-  import { createCreateFolderMutation } from "$lib/api/folders";
+  import { createCreateFolderMutation } from "#lib/api/folders/index.ts";
 
   import type { DialogProps } from "../dialog/Dialog.svelte";
 

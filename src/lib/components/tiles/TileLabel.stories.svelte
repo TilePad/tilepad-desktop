@@ -5,7 +5,7 @@
   import {
     LabelAlign,
     type TileLabel as TileLabelType,
-  } from "$lib/api/types/tiles";
+  } from "#lib/api/types/tiles.ts";
 
   import TileLabel from "./TileLabel.svelte";
 

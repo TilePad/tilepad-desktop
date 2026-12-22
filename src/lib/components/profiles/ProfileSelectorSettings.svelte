@@ -1,7 +1,7 @@
 <script lang="ts">
-  import type { ProfileModel } from "$lib/api/types/profiles";
+  import type { ProfileModel } from "#lib/api/types/profiles.ts";
 
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
   import SolarSettingsBold from "~icons/solar/settings-bold";
 
   import Tooltip from "../Tooltip.svelte";

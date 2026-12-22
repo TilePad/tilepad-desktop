@@ -2,7 +2,7 @@
   import type { ComponentProps } from "svelte";
 
   import { defineMeta } from "@storybook/addon-svelte-csf";
-  import { LabelAlign, TileIconType } from "$lib/api/types/tiles";
+  import { LabelAlign, TileIconType } from "#lib/api/types/tiles.ts";
 
   import TileGrid from "./TileGrid.svelte";
   import TileDraggingProvider from "./TileDraggingProvider.svelte";

@@ -2,8 +2,8 @@
   import { tick } from "svelte";
   import { Dialog } from "bits-ui";
   import { fade, slide } from "svelte/transition";
-  import { i18nContext } from "$lib/i18n/i18n.svelte";
-  import { fingerprint } from "$lib/utils/fingerprint";
+  import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
+  import { fingerprint } from "#lib/utils/fingerprint.ts";
   import SolarKeyBoldDuotone from "~icons/solar/key-bold-duotone";
   import SolarRoutingBoldDuotone from "~icons/solar/routing-bold-duotone";
   import SolarMonitorBoldDuotone from "~icons/solar/monitor-bold-duotone";
