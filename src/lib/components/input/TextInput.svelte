@@ -14,7 +14,12 @@
   }: Props = $props();
 </script>
 
-<input bind:value {...props} {type} class:input--full-width={fullWidth} />
+<input
+  bind:value
+  {...props}
+  {type}
+  class={{ "input--full-width": fullWidth }}
+/>
 
 <style>
   input {

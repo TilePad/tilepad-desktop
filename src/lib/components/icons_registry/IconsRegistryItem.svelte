@@ -24,7 +24,7 @@
   const i18n = i18nContext.get();
 </script>
 
-<button onclick={onClick} class="item" class:item--selected={selected}>
+<button onclick={onClick} class={["item", { "item--selected": selected }]}>
   <p class="name">{name}</p>
   <p class="description">{description}</p>
 

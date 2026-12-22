@@ -175,8 +175,7 @@
     onclick={onClick}
     style="--tile-border-color: {config.icon_options.border_color}"
     bind:this={button}
-    class="tile"
-    class:tile--dragging={dragging}
+    class={["tile", { "tile--dragging": dragging }]}
     aria-roledescription="button"
     data-drop-zone="filledTile"
     data-row={tile.position.row}

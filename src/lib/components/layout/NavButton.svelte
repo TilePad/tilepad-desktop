@@ -20,10 +20,15 @@
 
 <a
   {href}
-  class="button"
-  class:button--selected={href === "/"
-    ? page.route.id === "/(home)"
-    : page.route.id?.startsWith(href)}
+  class={[
+    "button",
+    {
+      "button--selected":
+        href === "/"
+          ? page.route.id === "/(home)"
+          : page.route.id?.startsWith(href),
+    },
+  ]}
 >
   <Icon class="icon" />
   <div class="content">

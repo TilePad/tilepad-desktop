@@ -73,8 +73,7 @@
   />
 {:else if src !== null}
   <img
-    class="tile__icon"
-    class:tile__icon--error={error}
+    class={["tile__icon", { "tile__icon--error": error }]}
     {src}
     alt="Tile Icon"
     onerror={onError}

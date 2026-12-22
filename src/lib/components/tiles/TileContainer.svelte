@@ -49,8 +49,7 @@
 </script>
 
 <div
-  class:tile-container--resizing={resizing}
-  class="tile-container"
+  class={["tile-container", { "tile-container--resizing": resizing }]}
   style="--tile-size-adjustment: {sizeAdjust}; --tile-width: {tileWidth}px; --tile-height: {tileHeight}px; --tile-x: {tileX}px; --tile-y: {tileY}px; --tile-z: {tileZ}"
 >
   {@render children?.()}

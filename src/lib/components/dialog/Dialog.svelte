@@ -95,8 +95,10 @@
 
             {#if actions}
               <div
-                class="actions"
-                class:actions--no-content={children === undefined}
+                class={[
+                  "actions",
+                  { "actions--no-content": children === undefined },
+                ]}
               >
                 {@render actions()}
               </div>

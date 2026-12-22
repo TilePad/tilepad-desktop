@@ -30,8 +30,7 @@
   empty
 >
   <div
-    class="tile"
-    class:tile--dropping={dropping}
+    class={["tile", { "tile--dropping": dropping }]}
     data-drop-zone="emptyTile"
     data-row={row}
     data-column={column}

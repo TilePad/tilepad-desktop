@@ -31,9 +31,11 @@
   type="button"
   {...props}
   disabled={disabled || loading}
-  class="btn {props.class}"
-  class:btn--transparent={transparent}
-  class:btn--loading={loading}
+  class={[
+    "btn",
+    props.class,
+    { "btn--transparent": transparent, "btn--loading": loading },
+  ]}
   data-size={size}
   data-variant={variant}
 >

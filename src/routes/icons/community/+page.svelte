@@ -4,12 +4,12 @@
   import { resolve } from "$app/paths";
   import Aside from "#lib/components/Aside.svelte";
   import { i18nContext } from "#lib/i18n/i18n.svelte.ts";
-  import { createIconPacksQuery } from "#lib/api/icons/index.ts";
   import { getErrorMessage } from "#lib/api/utils/error.ts";
+  import { createIconPacksQuery } from "#lib/api/icons/index.ts";
   import SolarBoxBoldDuotone from "~icons/solar/box-bold-duotone";
   import SolarShopBoldDuotone from "~icons/solar/shop-bold-duotone";
-  import { createIconPackRegistryQuery } from "#lib/api/icons_registry/index.ts";
   import SkeletonList from "#lib/components/skeleton/SkeletonList.svelte";
+  import { createIconPackRegistryQuery } from "#lib/api/icons_registry/index.ts";
   import IconsRegistryItem from "#lib/components/icons_registry/IconsRegistryItem.svelte";
   import IconsRegistryViewer from "#lib/components/icons_registry/IconsRegistryViewer.svelte";
 
@@ -79,10 +79,14 @@
     </Aside>
   {:else if iconPacksQuery.isSuccess}
     <div
-      class="plugins-wrapper"
-      class:plugins-wrapper--split={activeId !== null}
+      class={[
+        "plugins-wrapper",
+        { "plugins-wrapper--split": activeId !== null },
+      ]}
     >
-      <div class="plugins-list" class:plugins-list--split={activeId !== null}>
+      <div
+        class={["plugins-list", { "plugins-list--split": activeId !== null }]}
+      >
         {#each filteredRegistry as item (item.id)}
           <IconsRegistryItem
             name={item.name}

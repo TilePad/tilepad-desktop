@@ -108,8 +108,7 @@
 </script>
 
 <div
-  class="sidebar"
-  class:sidebar--expanded={sidebarExpanded}
+  class={["sidebar", { "sidebar--expanded": sidebarExpanded }]}
   data-drop-zone="sidebar"
 >
   <button class="sidebar-expand" onclick={onToggleExpanded}>
