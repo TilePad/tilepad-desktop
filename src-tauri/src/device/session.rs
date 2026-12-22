@@ -1,15 +1,18 @@
 use std::{io::ErrorKind, net::SocketAddr, sync::Arc};
 
+use anyhow::Context;
 use axum::extract::ws::WebSocket;
+
 use chacha20poly1305::{
-    AeadCore, KeyInit, XChaCha20Poly1305, XNonce,
-    aead::{Aead, OsRng, rand_core::RngCore},
+    XChaCha20Poly1305, XNonce,
+    aead::{Aead, Generate, KeyInit, common::getrandom::SysRng},
 };
+
 use parking_lot::RwLock;
 use tauri::async_runtime::spawn;
 use tracing::error;
 use uuid::Uuid;
-use x25519_dalek::PublicKey;
+use x25519_dalek::{PublicKey, rand_core::TryRng};
 
 use crate::{
     database::entity::{
@@ -174,7 +177,7 @@ impl DeviceSession {
         };
 
         // Encrypt challenge
-        let nonce = XChaCha20Poly1305::generate_nonce(&mut OsRng);
+        let nonce = XNonce::generate();
         let encrypted_message = match cipher.encrypt(&nonce, encoded_message.as_slice()) {
             Ok(value) => value,
             Err(err) => {
@@ -512,10 +515,12 @@ struct EncryptedChallenge {
 fn generate_encrypted_challenge(cipher: &XChaCha20Poly1305) -> anyhow::Result<EncryptedChallenge> {
     // Generate a random challenge bytes
     let mut challenge = [0u8; 128];
-    OsRng.fill_bytes(&mut challenge);
+    SysRng
+        .try_fill_bytes(&mut challenge)
+        .context("failed to generate random challenge")?;
 
     // Encrypt challenge
-    let nonce = XChaCha20Poly1305::generate_nonce(&mut OsRng);
+    let nonce = XNonce::generate();
     let encrypted_challenge = cipher
         .encrypt(&nonce, challenge.as_slice())
         .map_err(|_| anyhow::anyhow!("failed to encrypt challenge"))?;

@@ -24,72 +24,59 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@castlenine/svelte-qrcode": "2.3.0",
-    "@fontsource/roboto": "^5.3.0",
-    "@tanstack/svelte-query": "6.1.34",
-    "@tanstack/svelte-query-devtools": "6.1.34",
-    "@tauri-apps/api": "2.11.0",
-    "@tauri-apps/plugin-autostart": "2.5.1",
-    "@tauri-apps/plugin-deep-link": "2.4.9",
-    "@tauri-apps/plugin-opener": "2.5.4",
-    "@tauri-apps/plugin-updater": "2.10.1",
-    "bits-ui": "2.18.1",
-    "intl-messageformat": "^11.2.14",
-    "isomorphic-dompurify": "3.16.0",
-    "marked": "18.0.5",
-    "runed": "0.37.1",
+    "@castlenine/svelte-qrcode": "4.0.2",
+    "@fontsource/roboto": "^5.3.1",
+    "@tanstack/svelte-query": "6.4.12",
+    "@tanstack/svelte-query-devtools": "6.4.12",
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-autostart": "2.7.0",
+    "@tauri-apps/plugin-deep-link": "2.6.3",
+    "@tauri-apps/plugin-opener": "2.7.3",
+    "@tauri-apps/plugin-updater": "2.14.1",
+    "bits-ui": "2.24.3",
+    "intl-messageformat": "^13.0.0",
+    "isomorphic-dompurify": "4.10.0",
+    "marked": "18.4.2",
+    "runed": "0.38.0",
     "semver-ts": "1.0.3",
     "svelte-awesome-color-picker": "4.1.3",
-    "svelte-sonner": "1.1.1"
+    "svelte-sonner": "1.2.3"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
-    "@iconify-json/solar": "1.2.5",
+    "@iconify-json/solar": "1.2.18",
     "@iconify-json/twemoji": "1.2.5",
-    "@storybook/addon-svelte-csf": "^5.1.3",
-    "@storybook/sveltekit": "^10.6.0",
-    "@sveltejs/adapter-static": "^4.0.0",
-    "@sveltejs/kit": "^3.0.0",
-    "@sveltejs/load-config": "^0.2.2",
-    "@sveltejs/vite-plugin-svelte": "7.1.2",
-    "@tanstack/eslint-plugin-query": "5.101.0",
+    "@storybook/addon-svelte-csf": "^5.1.6",
+    "@storybook/sveltekit": "^11.0.7",
+    "@sveltejs/adapter-static": "^4.0.2",
+    "@sveltejs/kit": "^3.6.0",
+    "@sveltejs/load-config": "^0.2.4",
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "@tanstack/eslint-plugin-query": "5.108.9",
     "@tauri-apps/cli": "2.10.0",
-    "eslint": "10.4.1",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-perfectionist": "5.9.0",
-    "eslint-plugin-storybook": "^10.6.0",
-    "eslint-plugin-svelte": "3.19.0",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-perfectionist": "5.14.0",
+    "eslint-plugin-storybook": "^11.0.7",
+    "eslint-plugin-svelte": "3.24.1",
     "eslint-plugin-unused-imports": "4.4.1",
-    "globals": "^17.12.0",
-    "prettier": "3.8.3",
-    "prettier-plugin-svelte": "4.1.0",
-    "storybook": "^10.6.0",
-    "svelte": "^5.57.2",
-    "svelte-check": "^4.7.5",
-    "typescript": "^6.0.0",
-    "typescript-eslint": "8.61.0",
-    "unplugin-icons": "23.0.1",
-    "vite": "^8.4.0",
-    "vitest": "4.1.4"
-  },
-  "overrides": {
-    "@sveltejs/kit": {
-      "cookie": "^0.7.0"
-    }
-  },
-  "npm": {
-    "overrides": {
-      "cookie": "^0.7.0"
-    }
+    "globals": "^17.15.1",
+    "prettier": "3.10.3",
+    "prettier-plugin-svelte": "4.2.0",
+    "storybook": "^11.0.7",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "8.77.0",
+    "unplugin-icons": "24.0.1",
+    "vite": "^8.4.5",
+    "vitest": "5.1.2"
   },
   "packageManager": "pnpm@10.33.0",
   "pnpm": {
     "onlyBuiltDependencies": [
       "esbuild"
-    ],
-    "overrides": {
-      "cookie@<0.7.0": "^0.7.0"
-    }
+    ]
   },
   "imports": {
     "#lib": "./src/lib/index.js",

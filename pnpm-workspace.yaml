@@ -1,3 +1,10 @@
 packages:
   - "display"
   - "inspector"
+
+overrides:
+  # bits-ui@2.24.3 depends on svelte-toolbelt@0.10.7 which depends on runed@0.35.1 but doesn't strictly
+  # require that version just uses the stable apis from it, this is a forced bump to make it use a compatible newer version
+  # until they update it
+  bits-ui>runed: "0.38.0"
+  svelte-toolbelt>runed: "0.38.0"
