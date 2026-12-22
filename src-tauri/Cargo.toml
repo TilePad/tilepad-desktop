@@ -1,6 +1,6 @@
 [package]
 name = "tilepad-desktop"
-version = "0.1.6"
+version = "0.2.0"
 description = "Tilepad desktop app"
 authors = ["Jacobtread"]
 edition = "2024"
