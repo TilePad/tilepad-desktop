@@ -7,7 +7,7 @@
     trigger: Snippet<[{ props: Record<string, unknown> }]>;
     triggerProps?: Tooltip.TriggerProps;
     title?: string;
-    children: Snippet;
+    children?: Snippet;
   };
 
   let {
