@@ -144,7 +144,8 @@ pub async fn handle(
                 let path = Path::new(&path);
                 let mut system = System::new_with_specifics(RefreshKind::nothing().with_processes(
                     ProcessRefreshKind::nothing().with_exe(UpdateKind::OnlyIfNotSet),
-                ));
+                ))
+                .context("failed to setup system")?;
                 system.refresh_processes(ProcessesToUpdate::All, true);
 
                 for process in system.processes().values() {
