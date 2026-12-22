@@ -2,6 +2,28 @@ packages:
   - "display"
   - "inspector"
 
+allowBuilds:
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - '@sveltejs/adapter-static@4.0.2'
+  - '@sveltejs/kit@3.6.0'
+  - '@sveltejs/vite-plugin-svelte@7.4.0'
+  - '@typescript-eslint/eslint-plugin@8.77.0'
+  - '@typescript-eslint/parser@8.77.0'
+  - '@typescript-eslint/project-service@8.77.0'
+  - '@typescript-eslint/scope-manager@8.77.0'
+  - '@typescript-eslint/tsconfig-utils@8.77.0'
+  - '@typescript-eslint/type-utils@8.77.0'
+  - '@typescript-eslint/types@8.77.0'
+  - '@typescript-eslint/typescript-estree@8.77.0'
+  - '@typescript-eslint/utils@8.77.0'
+  - '@typescript-eslint/visitor-keys@8.77.0'
+  - globals@17.15.1
+  - svelte-check@4.8.2
+  - typescript-eslint@8.77.0
+  - vite@8.4.5
+
 overrides:
   # bits-ui@2.24.3 depends on svelte-toolbelt@0.10.7 which depends on runed@0.35.1 but doesn't strictly
   # require that version just uses the stable apis from it, this is a forced bump to make it use a compatible newer version
