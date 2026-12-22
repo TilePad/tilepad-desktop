@@ -17,7 +17,7 @@
   <nav class="nav">
     <NavButton
       icon={SolarLayersMinimalisticBoldDuotone}
-      href={resolve("/")}
+      href={resolve("/(home)")}
       title={i18n.f("profiles")}
     />
     <NavButton
